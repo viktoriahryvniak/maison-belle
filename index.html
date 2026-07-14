@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Maison Belle</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+
+  <body>
+    <div
+      data-hx-trigger="load"
+      data-hx-swap="outerHTML"
+      data-hx-get="global.header-nav.partial.html"
+    ></div>
+
+    <main class="main">
+      <div
+        data-hx-trigger="load"
+        data-hx-swap="outerHTML"
+        data-hx-get="global.header-hero.partial.html"
+      ></div>
+
+      <div
+        data-hx-trigger="load"
+        data-hx-swap="outerHTML"
+        data-hx-get="index.services.partial.html"
+      ></div>
+
+      <div
+        data-hx-trigger="load"
+        data-hx-swap="outerHTML"
+        data-hx-get="index.about.partial.html"
+      ></div>
+
+      <div
+        data-hx-trigger="load"
+        data-hx-swap="outerHTML"
+        data-hx-get="index.gallery.partial.html"
+      ></div>
+
+      <div
+        data-hx-trigger="load"
+        data-hx-swap="outerHTML"
+        data-hx-get="index.reviews.partial.html"
+      ></div>
+    </main>
+
+    <footer
+      data-hx-trigger="load"
+      data-hx-swap="outerHTML"
+      data-hx-get="global.footer.partial.html"
+    ></footer>
+
+    <div
+      data-hx-trigger="load"
+      data-hx-swap="outerHTML"
+      data-hx-get="global.booking-modal.partial.html"
+    ></div>
+
+    <div
+      class="gallery-lightbox"
+      id="gallery-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Перегляд фотографії"
+      aria-hidden="true"
+    >
+      <button
+        class="gallery-lightbox__overlay"
+        type="button"
+        aria-label="Закрити фотографію"
+        data-gallery-close
+      ></button>
+
+      <div class="gallery-lightbox__content">
+        <button
+          class="gallery-lightbox__close"
+          type="button"
+          aria-label="Закрити фотографію"
+          data-gallery-close
+        >
+          <span aria-hidden="true">×</span>
+        </button>
+
+        <button
+          class="gallery-lightbox__arrow gallery-lightbox__arrow--prev"
+          type="button"
+          aria-label="Показати попередню фотографію"
+          data-gallery-prev
+        >
+          <span aria-hidden="true">←</span>
+        </button>
+
+        <img class="gallery-lightbox__image" src="" alt="" />
+
+        <button
+          class="gallery-lightbox__arrow gallery-lightbox__arrow--next"
+          type="button"
+          aria-label="Показати наступну фотографію"
+          data-gallery-next
+        >
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+
+    <script src="https://unpkg.com/htmx.org@2.0.4"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

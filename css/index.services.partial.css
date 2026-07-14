@@ -1,0 +1,187 @@
+.services {
+  position: relative;
+  z-index: 20;
+  margin-top: -18px;
+  padding: 26px 0 86px;
+  background: var(--color-bg);
+}
+
+.services__head {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+
+/* ================= CARD ================= */
+
+.service-card {
+  position: relative;
+  background: var(--color-white);
+  border: 1px solid rgba(234, 219, 210, 0.75);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(82, 48, 37, 0.08);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 42px rgba(82, 48, 37, 0.12);
+}
+
+/* важливо: тут overflow visible, щоб іконка не обрізалась */
+.service-card__image-wrap {
+  height: 168px;
+  position: relative;
+  overflow: visible;
+}
+
+.service-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* іконка тепер повністю видима */
+.service-card__icon {
+  position: absolute;
+  left: 24px;
+  bottom: -28px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #f8eadf;
+  border: 7px solid var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-gold);
+  font-size: 23px;
+  box-shadow: 0 10px 22px rgba(92, 55, 42, 0.12);
+  z-index: 5;
+}
+
+.service-card__icon span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  font-size: 23px;
+  color: var(--color-gold);
+}
+
+/* більший верхній padding, щоб іконка не налазила на заголовок */
+.service-card__body {
+  padding: 44px 22px 26px;
+}
+
+.service-card__title {
+  margin: 0 0 12px;
+  font-family: var(--font-title);
+  font-size: 30px;
+  line-height: 1.05;
+  font-weight: 600;
+  color: var(--color-title);
+}
+
+.service-card__text {
+  margin: 0;
+  min-height: 72px;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--color-text-soft);
+}
+
+.service-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  padding: 0;
+  border: 0;
+  color: var(--color-accent);
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.service-card__link span:last-child {
+  transition: transform 0.25s ease;
+}
+
+.service-card__link:hover {
+  color: var(--color-accent-dark);
+}
+
+.service-card__link:hover span:last-child {
+  transform: translateX(4px);
+}
+@media (max-width: 1100px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-card__image-wrap {
+    height: 220px;
+  }
+}
+
+@media (max-width: 640px) {
+  .services {
+    margin-top: -10px;
+    padding: 28px 0 70px;
+  }
+
+  .services__head {
+    margin-bottom: 28px;
+  }
+
+  .services__grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .service-card__image-wrap {
+    height: 210px;
+  }
+
+  .service-card__icon {
+    left: 22px;
+    bottom: -27px;
+    width: 56px;
+    height: 56px;
+    font-size: 22px;
+  }
+
+  .service-card__body {
+    padding: 42px 20px 24px;
+  }
+
+  .service-card__title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 380px) {
+  .service-card__image-wrap {
+    height: 190px;
+  }
+
+  .service-card__title {
+    font-size: 25px;
+  }
+
+  .service-card__text {
+    font-size: 13px;
+  }
+}

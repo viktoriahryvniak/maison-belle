@@ -1,0 +1,120 @@
+:root {
+  --color-bg: #fffaf7;
+  --color-hero: #f8ece6;
+  --color-hero-light: #fcf5f1;
+
+  --color-white: #ffffff;
+
+  --color-title: #4a342d;
+  --color-text: #6d5a53;
+  --color-text-soft: #7f6a62;
+
+  --color-accent: #cc857a;
+  --color-accent-dark: #ba7469;
+
+  --color-gold: #cfa165;
+  --color-border: #eadbd2;
+
+  --shadow-soft: 0 16px 40px rgba(80, 45, 35, 0.1);
+  --shadow-button: 0 16px 34px rgba(204, 133, 122, 0.23);
+
+  --radius-small: 12px;
+  --radius-medium: 22px;
+  --radius-large: 32px;
+  --radius-pill: 999px;
+
+  --font-main: "Montserrat", Arial, sans-serif;
+  --font-title: "Cormorant Garamond", Georgia, serif;
+
+  --container-width: 1280px;
+  --container-padding: 24px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background: var(--color-bg);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: min(100% - 48px, var(--container-width));
+  margin: 0 auto;
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-title);
+  font-size: 44px;
+  line-height: 1.05;
+  font-weight: 600;
+  color: var(--color-title);
+}
+
+.section-eyebrow {
+  margin: 0 0 10px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 32px, var(--container-width));
+  }
+
+  .section-title {
+    font-size: 34px;
+  }
+}

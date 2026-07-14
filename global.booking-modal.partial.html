@@ -1,0 +1,171 @@
+<div
+  class="booking-modal"
+  id="booking-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="booking-modal-title"
+  aria-hidden="true"
+>
+  <div class="booking-modal__overlay" data-booking-close></div>
+
+  <div class="booking-modal__content">
+    <button
+      class="booking-modal__close"
+      type="button"
+      aria-label="Закрити вікно запису"
+      data-booking-close
+    >
+      <span aria-hidden="true">×</span>
+    </button>
+
+    <div class="booking-modal__head">
+      <p class="section-eyebrow">Онлайн-запис</p>
+
+      <h2 class="booking-modal__title" id="booking-modal-title">
+        Запишіться на процедуру
+      </h2>
+
+      <p class="booking-modal__description">
+        Залиште свої контактні дані, і ми зв’яжемося з вами для підтвердження
+        запису.
+      </p>
+    </div>
+
+    <form class="booking-form" id="booking-form">
+      <div class="booking-form__field">
+        <label class="booking-form__label" for="booking-name">
+          Ваше ім’я
+        </label>
+
+        <input
+          class="booking-form__input"
+          id="booking-name"
+          name="name"
+          type="text"
+          placeholder="Наприклад, Анна"
+          autocomplete="name"
+          required
+        />
+      </div>
+
+      <div class="booking-form__field">
+        <label class="booking-form__label" for="booking-phone">
+          Номер телефону
+        </label>
+
+        <input
+          class="booking-form__input"
+          id="booking-phone"
+          name="phone"
+          type="tel"
+          placeholder="+38 (___) ___ __ __"
+          autocomplete="tel"
+          required
+        />
+      </div>
+
+      <div class="booking-form__field">
+        <label class="booking-form__label" for="booking-service">
+          Оберіть послугу
+        </label>
+
+        <select
+          class="booking-form__select"
+          id="booking-service"
+          name="service"
+          required
+        >
+          <option value="" selected disabled>Оберіть послугу</option>
+          <option value="haircut">Стрижка та укладання</option>
+          <option value="coloring">Фарбування волосся</option>
+          <option value="makeup">Макіяж</option>
+          <option value="manicure">Манікюр</option>
+          <option value="brows">Оформлення брів</option>
+          <option value="lashes">Ламінування вій</option>
+          <option value="facial">Догляд за обличчям</option>
+        </select>
+      </div>
+
+      <div class="booking-form__row">
+        <div class="booking-form__field">
+          <label class="booking-form__label" for="booking-date">
+            Бажана дата
+          </label>
+
+          <input
+            class="booking-form__input"
+            id="booking-date"
+            name="date"
+            type="date"
+            required
+          />
+        </div>
+
+        <div class="booking-form__field">
+          <label class="booking-form__label" for="booking-time">
+            Бажаний час
+          </label>
+
+          <select
+            class="booking-form__select"
+            id="booking-time"
+            name="time"
+            required
+          >
+            <option value="" selected disabled>Оберіть час</option>
+            <option value="09:00">09:00</option>
+            <option value="10:00">10:00</option>
+            <option value="11:00">11:00</option>
+            <option value="12:00">12:00</option>
+            <option value="13:00">13:00</option>
+            <option value="14:00">14:00</option>
+            <option value="15:00">15:00</option>
+            <option value="16:00">16:00</option>
+            <option value="17:00">17:00</option>
+            <option value="18:00">18:00</option>
+            <option value="19:00">19:00</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="booking-form__field">
+        <label class="booking-form__label" for="booking-comment">
+          Коментар
+          <span class="booking-form__optional">необов’язково</span>
+        </label>
+
+        <textarea
+          class="booking-form__textarea"
+          id="booking-comment"
+          name="comment"
+          rows="4"
+          placeholder="Напишіть додаткові побажання"
+        ></textarea>
+      </div>
+
+      <label class="booking-form__agreement">
+        <input
+          class="booking-form__checkbox"
+          name="agreement"
+          type="checkbox"
+          required
+        />
+
+        <span class="booking-form__agreement-text">
+          Я погоджуюсь на обробку персональних даних
+        </span>
+      </label>
+
+      <button class="booking-form__submit" type="submit">
+        <span>Надіслати заявку</span>
+        <span aria-hidden="true">→</span>
+      </button>
+
+      <p
+        class="booking-form__message"
+        role="status"
+        aria-live="polite"
+      ></p>
+    </form>
+  </div>
+</div>
